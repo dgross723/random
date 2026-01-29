@@ -1,0 +1,8 @@
+def hr_checker(x):
+    if x > 100:
+        print ("You're HR is high!")
+    elif x < 60:
+        print ("You're HR is low!")
+    else:
+        print ("You're HR is normal")
+    return
